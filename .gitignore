@@ -1,0 +1,10 @@
+.env
+node_modules/
+
+# Windows OS temp and metadata files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+*.lnk

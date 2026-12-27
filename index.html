@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log & Stacktrace Triage Engine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <div>
+          <h1>Log & Stacktrace Triage Engine</h1>
+          <p class="subtitle">
+            Local diagnostics powered by Ollama (<code>qwen2.5-coder:3b</code>)
+          </p>
+        </div>
+        <div id="statusBadge" class="badge offline">Offline</div>
+      </header>
+
+      <main class="layout">
+        <section class="panel">
+          <label for="errorInput">Paste Error / Stacktrace</label>
+          <textarea
+            id="errorInput"
+            placeholder="Paste a console error or snippet..."
+          ></textarea>
+
+          <div class="controls">
+            <select id="modeSelect">
+              <option value="json">Structured JSON</option>
+              <option value="stream">Streaming Text</option>
+            </select>
+            <button id="analyzeBtn" type="button">Analyze</button>
+            <button id="stopBtn" type="button" class="secondary hidden">
+              Stop
+            </button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="output-header">
+            <label>Output</label>
+            <span id="metrics" class="metrics"></span>
+          </div>
+          <textarea id="output" class="output empty">
+            Waiting for your first run...
+          </textarea>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
