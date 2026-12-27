@@ -2,6 +2,8 @@
 
 A local-first diagnostic tool for analyzing logs and frontend stack traces with an Ollama model running entirely on your Windows machine.
 
+https://github.com/user-attachments/assets/27ae02ca-eb11-4eb4-a8ea-f96dcccc808c
+
 ## Overview
 
 Log & Stacktrace Triage Engine sends pasted errors and stack traces to Ollama instead of a cloud AI API. It is designed for privacy, predictable operating cost, and the typical 8 GB RAM Windows workstation.
